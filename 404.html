@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VELORA — Architecture of silence</title>
+<meta name="description" content="VELORA designs private houses in quiet places, thirty minutes from everything. 25 dB inside.">
+<meta name="theme-color" content="#101e26">
+<link rel="canonical" href="https://annoris.github.io/velora-studio/">
+<meta property="og:url" content="https://annoris.github.io/velora-studio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VELORA">
+<meta property="og:title" content="VELORA — Architecture of silence">
+<meta property="og:description" content="VELORA designs private houses in quiet places, thirty minutes from everything. 25 dB inside.">
+<meta property="og:image" content="https://annoris.github.io/velora-studio/img/h02-1600.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A travertine house on a still pine lake at dusk">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VELORA — Architecture of silence">
+<meta name="twitter:description" content="VELORA designs private houses in quiet places, thirty minutes from everything. 25 dB inside.">
+<meta name="twitter:image" content="https://annoris.github.io/velora-studio/img/h02-1600.jpg">
+<link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/geist-mono-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(max-width: 760px)" imagesrcset="img/h08m-480.avif?v=559267aa 480w, img/h08m-960.avif?v=559267aa 960w, img/h08m-1600.avif?v=559267aa 1600w" imagesizes="100vw" data-img-preload>
+<link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(min-width: 761px)" imagesrcset="img/h08-480.avif?v=e247a945 480w, img/h08-960.avif?v=e247a945 960w, img/h08-1600.avif?v=e247a945 1600w, img/h08-2560.avif?v=e247a945 2560w, img/h08-3200.avif?v=e247a945 3200w" imagesizes="100vw" data-img-preload>
+<link rel="stylesheet" href="assets/site.css?v=62d0bde0">
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":"project/*"},"eagerness":"moderate"}]}</script>
+<script>/* a page transition the browser skips (prerendered page, opt-in off, a phone saving power) rejects its promises; not an error */["pageswap","pagereveal"].forEach(function(n){addEventListener(n,function(e){var t=e.viewTransition;t&&["ready","finished","updateCallbackDone"].forEach(function(k){t[k]&&t[k].catch(function(){})})})})</script>
+</head>
+<body data-preloader>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div data-t-root class="site">
+
+<svg width="0" height="0" aria-hidden="true" class="abs">
+<defs>
+<mask id="lm-wm" maskUnits="userSpaceOnUse" x="0" y="0" width="1056" height="240"><rect width="1056" height="240" fill="black"/><path fill="white" d="M167.39236111111111 222.84722222222223Q166.25347222222223 222.84722222222223 164.82986111111111 221.99305555555554Q163.40625 221.13888888888889 162.83680555555554 218.29166666666666L117.85069444444446 37.77777777777777Q115.8576388888889 29.80555555555557 113.4375 26.67361111111113Q111.01736111111111 23.541666666666686 105.32291666666667 22.4027777777778L101.05208333333334 21.548611111111114Q97.06597222222223 20.694444444444457 97.06597222222223 17.84722222222223Q97.06597222222223 15.0 101.33680555555556 15.0H150.02430555555554Q154.01041666666669 15.0 154.01041666666669 18.131944444444457Q154.01041666666669 21.263888888888886 149.17013888888889 21.548611111111114L143.76041666666669 22.11805555555557Q138.92013888888889 22.4027777777778 137.63888888888889 25.1076388888889Q136.35763888888889 27.8125 137.78125 34.076388888888886L170.80902777777777 171.02777777777777Q171.37847222222223 172.73611111111111 172.65972222222223 172.73611111111111Q173.94097222222223 172.73611111111111 174.22569444444446 171.02777777777777L206.96875 40.05555555555557Q210.95486111111111 23.826388888888886 198.42708333333331 22.11805555555557L194.15625 21.548611111111114Q189.31597222222223 20.694444444444457 189.31597222222223 18.131944444444457Q189.31597222222223 15.0 193.30208333333334 15.0H233.16319444444446Q237.43402777777777 15.0 237.43402777777777 17.84722222222223Q237.43402777777777 20.694444444444457 233.44791666666666 21.548611111111114L229.17708333333331 22.4027777777778Q223.76736111111111 23.541666666666686 220.77777777777777 27.95486111111113Q217.78819444444446 32.36805555555557 215.79513888888889 40.34027777777777L171.66319444444446 218.29166666666666Q171.09375 221.13888888888889 169.8125 221.99305555555554Q168.53125 222.84722222222223 167.39236111111111 222.84722222222223Z M250.98958333333331 220.0Q246.71875 220.0 246.71875 216.86805555555554Q246.71875 214.30555555555554 250.42013888888889 213.45138888888889L256.96875 212.3125Q262.9479166666667 211.17361111111111 264.7986111111111 209.18055555555554Q266.64930555555554 207.1875 266.64930555555554 201.20833333333334V33.791666666666686Q266.64930555555554 27.8125 264.7986111111111 25.819444444444443Q262.9479166666667 23.826388888888886 256.96875 22.6875L250.42013888888889 21.548611111111114Q246.71875 20.694444444444457 246.71875 18.131944444444457Q246.71875 15.0 250.98958333333331 15.0H346.65625Q353.2048611111111 15.0 353.77430555555554 21.548611111111114L356.0520833333333 68.8125Q356.62152777777777 73.65277777777777 352.35069444444446 73.65277777777777Q348.93402777777777 73.65277777777777 348.3645833333333 69.95138888888889L346.65625 59.416666666666686Q343.52430555555554 40.05555555555557 333.84375 31.08680555555557Q324.16319444444446 22.11805555555557 307.0798611111111 22.11805555555557Q295.69097222222223 22.11805555555557 291.27777777777777 25.39236111111113Q286.8645833333333 28.666666666666686 286.8645833333333 36.923611111111114V105.54166666666667Q286.8645833333333 109.52777777777779 290.85069444444446 109.52777777777779H305.08680555555554Q317.6145833333333 109.52777777777779 320.46180555555554 96.14583333333334L323.30902777777777 81.90972222222223Q324.44791666666663 77.63888888888889 328.14930555555554 78.20833333333334Q331.28125 78.77777777777777 331.28125 83.04861111111111V147.11111111111111Q331.28125 151.38194444444446 328.14930555555554 151.95138888888889Q324.44791666666663 152.52083333333334 323.30902777777777 148.25L320.46180555555554 134.29861111111111Q318.46875 124.33333333333334 314.90972222222223 121.20138888888889Q311.35069444444446 118.06944444444444 304.8020833333333 118.06944444444444H290.85069444444446Q286.8645833333333 118.06944444444444 286.8645833333333 122.05555555555556V193.52083333333334Q286.8645833333333 203.77083333333334 292.13194444444446 208.3263888888889Q297.39930555555554 212.88194444444446 311.35069444444446 212.88194444444446Q325.58680555555554 212.88194444444446 335.69444444444446 205.62152777777777Q345.8020833333333 198.36111111111111 349.78819444444446 178.43055555555554L353.2048611111111 161.63194444444446Q354.05902777777777 157.93055555555554 357.47569444444446 157.93055555555554Q361.46180555555554 157.93055555555554 360.8923611111111 162.77083333333334L358.04513888888886 213.45138888888889Q357.47569444444446 220.0 350.9270833333333 220.0Z M388.96875 220.0Q384.6979166666667 220.0 384.6979166666667 216.86805555555554Q384.6979166666667 214.30555555555554 388.39930555555554 213.45138888888889L394.9479166666667 212.3125Q400.92708333333337 211.17361111111111 402.7777777777778 209.18055555555554Q404.62847222222223 207.1875 404.62847222222223 201.20833333333334V33.791666666666686Q404.62847222222223 27.8125 402.7777777777778 25.819444444444443Q400.92708333333337 23.826388888888886 394.9479166666667 22.6875L388.39930555555554 21.548611111111114Q384.6979166666667 20.694444444444457 384.6979166666667 18.131944444444457Q384.6979166666667 15.0 388.96875 15.0H441.0729166666667Q445.34375 15.0 445.34375 18.416666666666686Q445.34375 20.979166666666686 442.21180555555554 21.548611111111114L434.52430555555554 22.6875Q428.5451388888889 23.541666666666686 426.69444444444446 25.819444444444457Q424.84375 28.09722222222223 424.84375 34.076388888888886V193.52083333333334Q424.84375 203.77083333333334 430.68055555555554 208.3263888888889Q436.51736111111114 212.88194444444446 445.34375 212.88194444444446Q451.8923611111111 212.88194444444446 458.86805555555554 210.17708333333334Q465.84375 207.47222222222223 471.53819444444446 199.92708333333334Q477.2326388888889 192.38194444444446 480.0798611111111 177.86111111111111L483.78125 158.78472222222223Q484.6354166666667 155.08333333333334 488.05208333333337 155.08333333333334Q492.03819444444446 155.08333333333334 491.46875 159.92361111111111L488.05208333333337 213.45138888888889Q487.4826388888889 220.0 480.93402777777777 220.0Z M582.7534722222222 222.5625Q569.0868055555555 222.5625 557.1284722222222 214.44791666666669Q545.1701388888889 206.33333333333334 536.2013888888889 192.09722222222223Q527.2326388888889 177.86111111111111 522.25 158.64236111111111Q517.2673611111111 139.42361111111111 517.2673611111111 117.21527777777779Q517.2673611111111 95.00694444444444 522.25 75.93055555555557Q527.2326388888889 56.854166666666686 536.2013888888889 42.47569444444446Q545.1701388888889 28.09722222222223 557.1284722222222 20.125000000000014Q569.0868055555555 12.1527777777778 582.7534722222222 12.1527777777778Q596.4201388888889 12.1527777777778 608.2361111111111 20.125000000000014Q620.0520833333334 28.09722222222223 629.1631944444445 42.47569444444446Q638.2743055555555 56.854166666666686 643.2569444444445 75.93055555555557Q648.2395833333334 95.00694444444444 648.2395833333334 117.21527777777779Q648.2395833333334 139.42361111111111 643.2569444444445 158.64236111111111Q638.2743055555555 177.86111111111111 629.1631944444445 192.09722222222223Q620.0520833333334 206.33333333333334 608.2361111111111 214.44791666666669Q596.4201388888889 222.5625 582.7534722222222 222.5625ZM582.7534722222222 214.875Q602.96875 214.875 614.3576388888889 190.67361111111111Q625.7465277777778 166.47222222222223 625.7465277777778 117.21527777777779Q625.7465277777778 67.95833333333334 614.3576388888889 43.89930555555557Q602.96875 19.8402777777778 582.7534722222222 19.8402777777778Q562.8229166666666 19.8402777777778 551.2916666666666 43.89930555555557Q539.7604166666666 67.95833333333334 539.7604166666666 117.21527777777779Q539.7604166666666 166.47222222222223 551.2916666666666 190.67361111111111Q562.8229166666666 214.875 582.7534722222222 214.875Z M796.7534722222222 222.5625Q771.9826388888888 222.5625 765.1493055555555 190.10416666666666L758.6006944444443 158.5Q755.46875 143.125 751.625 135.15277777777777Q747.78125 127.18055555555556 741.0902777777778 124.33333333333334Q734.3993055555555 121.48611111111111 722.7256944444443 121.48611111111111Q718.7395833333333 121.48611111111111 716.4618055555554 123.62152777777777Q714.1840277777777 125.75694444444444 714.1840277777777 128.88888888888889V200.06944444444446Q714.1840277777777 206.04861111111111 716.4618055555554 208.18402777777777Q718.7395833333333 210.31944444444446 726.7118055555555 211.74305555555554L737.2465277777777 213.45138888888889Q740.3784722222222 214.02083333333334 740.3784722222222 216.58333333333334Q740.3784722222222 220.0 736.1076388888888 220.0H678.3090277777777Q674.0381944444443 220.0 674.0381944444443 216.86805555555554Q674.0381944444443 214.30555555555554 677.7395833333333 213.45138888888889L684.2881944444443 212.3125Q690.2673611111111 211.17361111111111 692.1180555555555 209.18055555555554Q693.96875 207.1875 693.96875 201.20833333333334V33.791666666666686Q693.96875 27.8125 692.1180555555555 25.819444444444443Q690.2673611111111 23.826388888888886 684.2881944444443 22.6875L677.7395833333333 21.548611111111114Q674.0381944444443 20.694444444444457 674.0381944444443 18.131944444444457Q674.0381944444443 15.0 678.3090277777777 15.0H736.1076388888888Q752.90625 15.0 766.0034722222222 21.548611111111114Q779.1006944444443 28.09722222222223 786.5034722222222 39.62847222222223Q793.90625 51.15972222222223 793.90625 66.25Q793.90625 84.1875 783.0868055555555 98.56597222222223Q772.2673611111111 112.94444444444444 755.7534722222222 118.92361111111111Q753.7604166666666 119.49305555555556 753.6180555555554 120.77430555555556Q753.4756944444443 122.05555555555556 755.46875 122.90972222222223Q764.5798611111111 127.18055555555556 769.8472222222222 134.86805555555554Q775.1145833333333 142.55555555555554 777.9618055555555 155.36805555555554L784.2256944444443 184.40972222222223Q787.3576388888888 199.21527777777777 791.6284722222222 205.47916666666666Q795.8993055555555 211.74305555555554 802.4479166666666 211.74305555555554Q804.7256944444443 211.74305555555554 806.5763888888888 211.03125Q808.4270833333333 210.31944444444446 811.2743055555554 208.32638888888889Q813.5520833333333 206.90277777777777 815.5451388888888 207.61458333333331Q817.5381944444443 208.32638888888889 817.5381944444443 210.60416666666666Q817.5381944444443 215.44444444444446 811.2743055555554 219.00347222222223Q805.0104166666666 222.5625 796.7534722222222 222.5625ZM733.2604166666666 114.36805555555556Q752.6215277777777 114.36805555555556 762.5868055555554 101.41319444444446Q772.5520833333333 88.45833333333334 772.5520833333333 66.81944444444446Q772.5520833333333 45.75 761.0208333333333 33.934027777777786Q749.4895833333333 22.11805555555557 729.2743055555555 22.11805555555557Q714.1840277777777 22.11805555555557 714.1840277777777 33.50694444444446V98.70833333333334Q714.1840277777777 114.36805555555556 733.2604166666666 114.36805555555556Z M822.8368055555555 220.0Q818.5659722222222 220.0 818.5659722222222 217.15277777777777Q818.5659722222222 214.30555555555554 822.5520833333333 213.45138888888889L826.8229166666666 212.59722222222223Q832.5173611111111 211.45833333333334 835.3645833333333 207.0451388888889Q838.2118055555555 202.63194444444446 840.2048611111111 194.65972222222223L884.3368055555555 16.708333333333343Q884.90625 13.861111111111114 886.1875 13.006944444444457Q887.46875 12.1527777777778 888.6076388888888 12.1527777777778Q890.03125 12.1527777777778 891.3125 13.006944444444457Q892.59375 13.861111111111114 893.1631944444443 16.708333333333343L938.1493055555555 197.22222222222223Q940.1423611111111 205.19444444444446 942.7048611111111 208.3263888888889Q945.2673611111111 211.45833333333334 950.6770833333333 212.59722222222223L954.9479166666666 213.45138888888889Q958.9340277777777 214.30555555555554 958.9340277777777 217.15277777777777Q958.9340277777777 220.0 954.6631944444443 220.0H905.9756944444443Q901.9895833333333 220.0 901.9895833333333 216.86805555555554Q901.9895833333333 213.73611111111111 906.8298611111111 213.45138888888889L912.2395833333333 212.88194444444446Q917.0798611111111 212.3125 918.3611111111111 209.75Q919.6423611111111 207.1875 918.21875 200.92361111111111L907.3993055555555 156.79166666666669Q905.6909722222222 149.38888888888889 898.0034722222222 149.38888888888889H868.1076388888888Q860.7048611111111 149.38888888888889 858.7118055555555 156.79166666666669L849.03125 194.94444444444446Q844.7604166666666 211.17361111111111 857.5729166666666 212.88194444444446L861.84375 213.45138888888889Q866.6840277777777 214.30555555555554 866.6840277777777 216.86805555555554Q866.6840277777777 220.0 862.6979166666666 220.0ZM867.2534722222222 140.84722222222223H898.5729166666666Q903.1284722222222 140.84722222222223 902.2743055555555 136.00694444444446L884.0520833333333 59.701388888888886H882.6284722222222L863.5520833333333 136.00694444444446Q862.6979166666666 140.84722222222223 867.2534722222222 140.84722222222223Z"/></mask>
+<g id="l-wm"><rect width="1056" height="240" fill="currentColor" mask="url(#lm-wm)"></rect></g>
+<mask id="lm-arch" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="240"><rect width="200" height="240" fill="black"/><path fill="white" d="M20 215V25H180V155H162V43H38V197H134V215ZM74 155V79H144V97H92V155Z"/></mask>
+<g id="l-arch"><rect width="200" height="240" fill="currentColor" mask="url(#lm-arch)"></rect></g>
+</defs>
+</svg>
+
+
+<header class="label grid-12 site-head">
+<a href="./" class="col-1-4 brand" aria-label="VELORA Architecture, home"><svg width="20" height="24" viewBox="0 0 200 240" aria-hidden="true"><use href="#l-arch"></use></svg><span>Velora<br><span class="tone-2">Architecture</span></span></a>
+<span class="col-4-6">Lviv — Warsaw<br><span class="tone-2">Est. 2014</span></span>
+<nav aria-label="Main" class="col-6-10 nav-main"><a href="project/">Projects</a><a href="method/">Method</a><a href="#studio">Studio</a><a href="#contact">Contact</a></nav>
+<span class="col-10-13 ta-r">Now: 68 dB<br><span class="tone-2">Your city, right now</span></span>
+</header>
+
+<div class="db-badge" data-db-badge aria-hidden="true" hidden></div>
+
+<main id="main" tabindex="-1">
+<!-- 01 HERO -->
+<section data-hero data-noreveal aria-label="Hero" class="stack-h-900">
+<picture data-img="h08"><source media="(max-width: 760px)" type="image/avif" srcset="img/h08m-480.avif?v=559267aa 480w, img/h08m-960.avif?v=559267aa 960w, img/h08m-1600.avif?v=559267aa 1600w" sizes="100vw"><source media="(max-width: 760px)" type="image/webp" srcset="img/h08m-480.webp?v=559267aa 480w, img/h08m-960.webp?v=559267aa 960w, img/h08m-1600.webp?v=559267aa 1600w" sizes="100vw"><source type="image/avif" srcset="img/h08-480.avif?v=e247a945 480w, img/h08-960.avif?v=e247a945 960w, img/h08-1600.avif?v=e247a945 1600w, img/h08-2560.avif?v=e247a945 2560w, img/h08-3200.avif?v=e247a945 3200w" sizes="100vw"><source type="image/webp" srcset="img/h08-480.webp?v=e247a945 480w, img/h08-960.webp?v=e247a945 960w, img/h08-1600.webp?v=e247a945 1600w, img/h08-2560.webp?v=e247a945 2560w, img/h08-3200.webp?v=e247a945 3200w" sizes="100vw"><img src="img/h08-1600.jpg?v=e247a945" width="3200" height="2133" data-tone="#4c4745" data-hero-img data-axis-gap=".36 .6" alt="A low travertine house on a still pine lake at dusk, its glass room lit, two people sitting on the stone steps" class="fill cover hero-img" fetchpriority="high"></picture>
+<div aria-hidden="true" class="fill shade-hero"></div>
+<div data-axis aria-hidden="true" class="axis axis-light"></div>
+
+
+<div data-hero-fade class="grid-12 mt-120">
+<h1 class="col-1-5 h-l m-0 serif">Architecture<br>of silence.</h1>
+<div class="col-6-10 stack-3">
+<p class="body-l p">We design homes where the loudest thing is the rain. In quiet places, thirty minutes from everything.</p>
+<div class="label row-6"><a href="project/" class="link-line">See the projects</a><a href="#contact" class="link-line">Start a project</a></div>
+</div>
+</div>
+
+<div data-hero-fade class="label grid-12 div-5">
+<span class="col-1-4">25 dB or less at night<br><span class="tone-2">30 min to Lviv</span></span>
+<span class="col-4-6">49.9312° N<br>23.6187° E</span>
+<span class="col-6-10 row-7"><a href="project/lull-house/" class="u">LULL_HOUSE.JPG</a><a href="project/pine-court/" class="u">PINE_COURT.JPG</a><span>HOLLOW.JPG</span></span>
+<span class="col-10-13 ta-r">Scroll ↓<br><span class="tone-2">68 → 25 dB</span></span>
+</div>
+<svg data-hero-wm viewBox="0 0 1056 240" role="img" aria-label="VELORA" class="hero-wm"><use href="#l-wm"></use></svg>
+</section>
+
+<!-- 02 STATEMENT -->
+<section id="statement" data-pin="320" data-noreveal aria-label="Statement" class="bg-c">
+<div data-pin-inner class="stack-5">
+<div data-axis aria-hidden="true" class="axis axis-tan"></div>
+<div class="label sec-head"><span>01 / 10 · Statement</span><span>62 dB</span></div>
+<p data-st-fade class="display p-4 serif">We don’t build&nbsp;<picture data-img="g16"><source type="image/avif" srcset="img/g16-480.avif?v=522efa67 480w, img/g16-960.avif?v=522efa67 960w, img/g16-1600.avif?v=522efa67 1600w" sizes="(max-width: 760px) 25vw, 14vw"><source type="image/webp" srcset="img/g16-480.webp?v=522efa67 480w, img/g16-960.webp?v=522efa67 960w, img/g16-1600.webp?v=522efa67 1600w" sizes="(max-width: 760px) 25vw, 14vw"><img src="img/g16-1600.jpg?v=522efa67" width="1707" height="2560" data-tone="#61594e" data-st-pill alt="The entrance side of Lull House: a gravel path through tall pines to its rammed earth walls" class="pill-img" loading="lazy" decoding="async"></picture> far from the city.<br class="br-wide"> We&nbsp;build&nbsp;<picture data-img="h02"><source type="image/avif" srcset="img/h02-480.avif?v=66199054 480w, img/h02-960.avif?v=66199054 960w, img/h02-1600.avif?v=66199054 1600w" sizes="(max-width: 760px) 19vw, 11vw"><source type="image/webp" srcset="img/h02-480.webp?v=66199054 480w, img/h02-960.webp?v=66199054 960w, img/h02-1600.webp?v=66199054 1600w" sizes="(max-width: 760px) 19vw, 11vw"><img src="img/h02-1600.jpg?v=66199054" width="1707" height="2560" data-tone="#786552" alt="Layers of a rammed earth wall" class="pill-img-s" loading="lazy" decoding="async"></picture> far from the&nbsp;<picture data-img="g04"><source type="image/avif" srcset="img/g04-480.avif?v=09a0bd2e 480w, img/g04-960.avif?v=09a0bd2e 960w, img/g04-1600.avif?v=09a0bd2e 1600w" sizes="(max-width: 760px) 23vw, 13vw"><source type="image/webp" srcset="img/g04-480.webp?v=09a0bd2e 480w, img/g04-960.webp?v=09a0bd2e 960w, img/g04-1600.webp?v=09a0bd2e 1600w" sizes="(max-width: 760px) 23vw, 13vw"><img src="img/g04-1600.jpg?v=09a0bd2e" width="1707" height="2560" data-tone="#55524f" alt="An empty road disappearing into misty hills" class="pill-img-m" loading="lazy" decoding="async"></picture> noise.</p>
+<div data-st-fade class="grid-12 div-3">
+<div aria-hidden="true" class="col-1-13 div-6"></div>
+<span class="col-1-4 label lh-145">Thirty minutes out<br><span class="tone-4">Under 25 dB at night</span></span>
+<p class="col-6-10 body-l p-2">Close enough for school, work and the doctor. Far enough that the night stays under 25 dB. Every plot we take passes both tests.</p>
+<span class="col-11-13 mono fs-12-5">STATEMENT.TXT</span>
+</div>
+<div data-st-layer data-noscramble aria-hidden="true" class="fill st-layer">
+<picture data-img="g16"><source type="image/avif" srcset="img/g16-480.avif?v=522efa67 480w, img/g16-960.avif?v=522efa67 960w, img/g16-1600.avif?v=522efa67 1600w" sizes="100vw"><source type="image/webp" srcset="img/g16-480.webp?v=522efa67 480w, img/g16-960.webp?v=522efa67 960w, img/g16-1600.webp?v=522efa67 1600w" sizes="100vw"><img src="img/g16-1600.jpg?v=522efa67" width="1707" height="2560" data-tone="#61594e" data-st-layer-img alt="" class="fill cover img-2" loading="lazy" decoding="async"></picture>
+<div class="fill bg"></div>
+<div data-st-over class="st-over">
+<div class="label split"><span>Lull House · forest edge</span><span>62 → 55 dB</span></div>
+<p class="display p-5 serif">Silence is not a location. <span class="tone-2 nw">It is a decision.</span></p>
+<div class="label row-8"><span>Which plot · which way the house turns · how thick the walls are · where you sleep</span><span class="case-none">FOREST_EDGE.JPG</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 03 SILENCE HAS A NUMBER -->
+<section aria-label="Silence has a number" class="sec-paper-rule">
+<div data-axis aria-hidden="true" class="axis axis-tan"></div>
+<div class="label sec-head"><span>02 / 10 · Measured</span><span>55 dB</span></div>
+<div class="grid-12 mt-120">
+<div class="col-1-5 stack-24">
+<h2 class="h-xl m-0 serif">Silence has a number.</h2>
+<p class="body-l p">We measure it, design for it and write it into the contract. Inside a VELORA bedroom it is 25 dB or less: quieter than a whisper.</p>
+</div>
+<div class="col-6-10 stack-6">
+<div data-rise class="row-2"><span class="num-m tone-5">70</span><span class="mono fs-12-2">Evening traffic<br>under your window</span></div>
+<div data-rise class="row-2"><span class="num-m tone-5">55</span><span class="mono fs-12-2">An open-plan office</span></div>
+<div data-rise class="row-2"><span class="num-m tone-5">40</span><span class="mono fs-12-2">A city flat at night,<br>windows closed</span></div>
+<div data-rise class="row-2"><span class="num-m tone-5">30</span><span class="mono fs-12-2">A whisper</span></div>
+<div data-rise class="row-9"><span data-count="25" data-from="70" class="num-xl lh-09">25<span class="mono fs-12-6">dB</span></span><span class="mono fs-12-2">A VELORA bedroom<br><span class="tone-4">Written in the contract</span></span></div>
+</div>
+<figure class="col-10-13 stack-7">
+<picture data-img="h01"><source type="image/avif" srcset="img/h01-480.avif?v=a16bd6cd 480w, img/h01-960.avif?v=a16bd6cd 960w, img/h01-1600.avif?v=a16bd6cd 1600w, img/h01-2560.avif?v=a16bd6cd 2560w" sizes="(max-width: 760px) 90vw, 24vw"><source type="image/webp" srcset="img/h01-480.webp?v=a16bd6cd 480w, img/h01-960.webp?v=a16bd6cd 960w, img/h01-1600.webp?v=a16bd6cd 1600w, img/h01-2560.webp?v=a16bd6cd 2560w" sizes="(max-width: 760px) 90vw, 24vw"><img src="img/h01-1600.jpg?v=a16bd6cd" width="2560" height="1707" data-tone="#72675a" alt="A long travertine corridor opening onto a lake, a single figure in black at the far end" class="cover img-h-560" loading="lazy" decoding="async"></picture>
+<figcaption class="mono fs-12-row"><span>CORRIDOR.JPG</span><span>21 dB</span></figcaption>
+</figure>
+</div>
+</section>
+
+<!-- 04 FOUR LAYERS -->
+<section aria-label="Four layers" class="sec-ink">
+<div data-axis aria-hidden="true" class="axis axis-dim"></div>
+<div class="label sec-head"><span>03 / 10 · Method</span><span>49 dB</span></div>
+<div class="grid-12 mt-120-3">
+<h2 class="col-1-6 h-xl m-0 serif">Silence is built<br>in four layers.</h2>
+<a href="method/" class="col-11-13 label link-line-end">How we work →</a>
+</div>
+<div class="grid-4-mt-80">
+<article data-float="40" class="stack-16">
+<picture data-img="g07"><source type="image/avif" srcset="img/g07-480.avif?v=85bad019 480w, img/g07-960.avif?v=85bad019 960w, img/g07-1600.avif?v=85bad019 1600w" sizes="(max-width: 760px) 72vw, 24vw"><source type="image/webp" srcset="img/g07-480.webp?v=85bad019 480w, img/g07-960.webp?v=85bad019 960w, img/g07-1600.webp?v=85bad019 1600w" sizes="(max-width: 760px) 72vw, 24vw"><img src="img/g07-1600.jpg?v=85bad019" width="1707" height="2560" data-tone="#444430" alt="A sound meter on a tripod in a clearing among pines, seen from high above" class="cover ar-45" loading="lazy" decoding="async"></picture>
+<div class="mono fs-12-row"><span>01</span><span>LAND.JPG</span></div>
+<h3 class="h-s m-0">Land</h3>
+<p class="body tone-2 m-0">We find quiet before you buy it. Every plot gets a seven-day silence audit: mornings, nights, weekends.</p>
+</article>
+<article data-float="120" class="stack-mt-80">
+<picture data-img="h04"><source type="image/avif" srcset="img/h04-480.avif?v=503db838 480w, img/h04-960.avif?v=503db838 960w, img/h04-1600.avif?v=503db838 1600w" sizes="(max-width: 760px) 72vw, 24vw"><source type="image/webp" srcset="img/h04-480.webp?v=503db838 480w, img/h04-960.webp?v=503db838 960w, img/h04-1600.webp?v=503db838 1600w" sizes="(max-width: 760px) 72vw, 24vw"><img src="img/h04-1600.jpg?v=503db838" width="1707" height="2560" data-tone="#3e3d3a" alt="Aerial view of Lull House: a long travertine house on the lake shore, a walled courtyard with one pine on the forest side" class="cover ar-45" loading="lazy" decoding="async"></picture>
+<div class="mono fs-12-row"><span>02</span><span>FORM.JPG</span></div>
+<h3 class="h-s m-0">Form</h3>
+<p class="body tone-2 m-0">The house turns its back to the road. Courtyards, folds and deep walls stop sound before it reaches you.</p>
+</article>
+<article data-float="200" class="stack-mt-160">
+<picture data-img="h05"><source type="image/avif" srcset="img/h05-480.avif?v=3b04e861 480w, img/h05-960.avif?v=3b04e861 960w, img/h05-1600.avif?v=3b04e861 1600w" sizes="(max-width: 760px) 72vw, 24vw"><source type="image/webp" srcset="img/h05-480.webp?v=3b04e861 480w, img/h05-960.webp?v=3b04e861 960w, img/h05-1600.webp?v=3b04e861 1600w" sizes="(max-width: 760px) 72vw, 24vw"><img src="img/h05-1600.jpg?v=3b04e861" width="1707" height="2560" data-tone="#857a6d" alt="A rammed earth block, a larch board, raw wool and a stone on a travertine shelf" class="cover ar-45" loading="lazy" decoding="async"></picture>
+<div class="mono fs-12-row"><span>03</span><span>MATTER.JPG</span></div>
+<h3 class="h-s m-0">Matter</h3>
+<p class="body tone-2 m-0">Rammed earth, timber, stone, wool. Materials that absorb, not echo.</p>
+</article>
+<article data-float="280" class="stack-mt-240">
+<picture data-img="g11"><source type="image/avif" srcset="img/g11-480.avif?v=e084b0ab 480w, img/g11-960.avif?v=e084b0ab 960w, img/g11-1600.avif?v=e084b0ab 1600w" sizes="(max-width: 760px) 72vw, 24vw"><source type="image/webp" srcset="img/g11-480.webp?v=e084b0ab 480w, img/g11-960.webp?v=e084b0ab 960w, img/g11-1600.webp?v=e084b0ab 1600w" sizes="(max-width: 760px) 72vw, 24vw"><img src="img/g11-1600.jpg?v=e084b0ab" width="1707" height="2560" data-tone="#53463a" alt="A warm bedroom of rammed earth with one tall window to the pines and the lake" class="cover ar-45" loading="lazy" decoding="async"></picture>
+<div class="mono fs-12-row"><span>04</span><span>RHYTHM.JPG</span></div>
+<h3 class="h-s m-0">Rhythm</h3>
+<p class="body tone-2 m-0">Bedrooms deep inside, the kitchen facing morning light, one quiet room in every home.</p>
+</article>
+</div>
+</section>
+
+<!-- 05 QUIET, NOT FAR -->
+<section aria-label="Quiet, not far" class="sec-paper-open">
+<div data-axis aria-hidden="true" class="axis axis-tan"></div>
+<div class="label sec-head"><span>04 / 10 · Location</span><span>44 dB</span></div>
+<div class="grid-12 mt-120">
+<div class="col-1-5 stack-24">
+<h2 class="h-xl m-0 serif">Quiet,<br><span class="tone-5">not far.</span></h2>
+<p class="body-l p">Before we draw a single line, every plot passes one test. If everyday life is more than thirty minutes away, we walk away.</p>
+</div>
+<div class="col-6-13 pl-20">
+<div data-rise class="row-3"><span class="mono fs-12">School</span><span data-count="12" class="num-l lh-1">12<span class="mono fs-12-4">MIN</span></span></div>
+<div data-rise class="row-3"><span class="mono fs-12">Hospital</span><span data-count="18" class="num-l lh-1">18<span class="mono fs-12-4">MIN</span></span></div>
+<div data-rise class="row-3"><span class="mono fs-12">City centre</span><span data-count="25" class="num-l lh-1">25<span class="mono fs-12-4">MIN</span></span></div>
+<div data-rise class="row-10"><span class="mono fs-12">Airport</span><span data-count="45" class="num-l lh-1">45<span class="mono fs-12-4">MIN</span></span></div>
+<div class="mono tone-4 fs-12-row-2"><span>Average across our houses</span><span>The 30-minute rule. No exceptions.</span></div>
+</div>
+</div>
+<figure data-pano data-noreveal class="h-680">
+<picture data-img="g06"><source type="image/avif" srcset="img/g06-480.avif?v=83799aa5 480w, img/g06-960.avif?v=83799aa5 960w, img/g06-1600.avif?v=83799aa5 1600w, img/g06-2560.avif?v=83799aa5 2560w" sizes="100vw"><source type="image/webp" srcset="img/g06-480.webp?v=83799aa5 480w, img/g06-960.webp?v=83799aa5 960w, img/g06-1600.webp?v=83799aa5 1600w, img/g06-2560.webp?v=83799aa5 2560w" sizes="100vw"><img src="img/g06-1600.jpg?v=83799aa5" width="2560" height="2349" data-tone="#675a4c" data-pano-img alt="A woman in white walking down a path through autumn grass to the lake, wooded hills and a distant village beyond" class="cover img" loading="lazy" decoding="async"></picture>
+<figcaption class="label row-abs"><span>The road is there. You just can’t hear it.</span><span class="case-none">PATH_TO_LAKE.JPG</span></figcaption>
+</figure>
+</section>
+
+<!-- 06 PROJECTS -->
+<section id="projects" aria-label="Selected projects" class="sec-sand">
+<div data-axis aria-hidden="true" class="axis axis-tan-2"></div>
+<div class="label sec-head"><span>05 / 10 · Projects</span><span>40 dB</span></div>
+<div class="grid-12 mt-120-3">
+<h2 class="col-1-6 h-xl m-0 serif">Selected<br>silence.</h2>
+<a href="project/" class="col-11-13 label link-line-dark-end">All projects →</a>
+</div>
+<div class="grid-12 mt-80">
+<a href="project/lull-house/" data-float="60" class="col-1-7 stack-16 card">
+<div class="card-media"><picture data-img="g16"><source type="image/avif" srcset="img/g16-480.avif?v=522efa67 480w, img/g16-960.avif?v=522efa67 960w, img/g16-1600.avif?v=522efa67 1600w" sizes="(max-width: 760px) 90vw, 48vw"><source type="image/webp" srcset="img/g16-480.webp?v=522efa67 480w, img/g16-960.webp?v=522efa67 960w, img/g16-1600.webp?v=522efa67 1600w" sizes="(max-width: 760px) 90vw, 48vw"><img src="img/g16-1600.jpg?v=522efa67" width="1707" height="2560" data-tone="#61594e" alt="Lull House: a long, low travertine house among tall pines, seen from the forest side" class="cover img-h-780 vt-lull" loading="lazy" decoding="async"></picture><span class="card-cta label" data-noscramble aria-hidden="true">View case →</span></div>
+<div class="split-base"><span data-scramble class="h-s">Lull House</span><span class="mono fs-12">21 dB bedroom · 30 min to Lviv</span></div>
+<span class="mono tone-6 fs-12">Yavoriv forest · 2025 · 160&nbsp;m²</span>
+</a>
+<a href="project/pine-court/" data-float="200" class="col-8-12 stack-mt-240 card">
+<div class="card-media"><picture data-img="p01"><source media="(max-width: 760px)" type="image/avif" srcset="img/p01m-480.avif?v=d6cca3bf 480w, img/p01m-960.avif?v=d6cca3bf 960w, img/p01m-1600.avif?v=d6cca3bf 1600w, img/p01m-2048.avif?v=d6cca3bf 2048w" sizes="100vw"><source media="(max-width: 760px)" type="image/webp" srcset="img/p01m-480.webp?v=d6cca3bf 480w, img/p01m-960.webp?v=d6cca3bf 960w, img/p01m-1600.webp?v=d6cca3bf 1600w, img/p01m-2048.webp?v=d6cca3bf 2048w" sizes="100vw"><source type="image/avif" srcset="img/p01-480.avif?v=49ba5cc4 480w, img/p01-960.avif?v=49ba5cc4 960w, img/p01-1600.avif?v=49ba5cc4 1600w, img/p01-2560.avif?v=49ba5cc4 2560w, img/p01-3200.avif?v=49ba5cc4 3200w" sizes="(max-width: 760px) 74vw, 32vw"><source type="image/webp" srcset="img/p01-480.webp?v=49ba5cc4 480w, img/p01-960.webp?v=49ba5cc4 960w, img/p01-1600.webp?v=49ba5cc4 1600w, img/p01-2560.webp?v=49ba5cc4 2560w, img/p01-3200.webp?v=49ba5cc4 3200w" sizes="(max-width: 760px) 74vw, 32vw"><img src="img/p01-1600.jpg?v=49ba5cc4" width="3200" height="2133" data-tone="#585146" alt="Pine Court: three travertine and larch houses stepping down a pine slope to a lake" class="cover ar-45 vt-pine pc-card" loading="lazy" decoding="async"></picture><span class="card-cta label" data-noscramble aria-hidden="true">View case →</span></div>
+<div class="split-base"><span data-scramble class="h-s">Pine Court</span><span class="mono fs-12">24 dB inside · 20 min to Lviv</span></div>
+<span class="mono tone-6 fs-12">Three houses on a pine slope · 2025 · 3 × 96&nbsp;m²</span>
+</a>
+<article data-float="120" class="col-3-7 stack-16 card-soon">
+<div class="card-media"><picture data-img="h00"><source type="image/avif" srcset="img/h00-480.avif?v=39c5a882 480w, img/h00-960.avif?v=39c5a882 960w, img/h00-1600.avif?v=39c5a882 1600w" sizes="(max-width: 760px) 74vw, 32vw"><source type="image/webp" srcset="img/h00-480.webp?v=39c5a882 480w, img/h00-960.webp?v=39c5a882 960w, img/h00-1600.webp?v=39c5a882 1600w" sizes="(max-width: 760px) 74vw, 32vw"><img src="img/h00-1600.jpg?v=39c5a882" width="1707" height="2560" data-tone="#756e63" alt="Hollow Retreat, a travertine house cantilevered over a rocky lake shore, a man sitting at the edge of its terrace" class="cover ar-45" loading="lazy" decoding="async"></picture><span class="card-soon-tag label">Case · Coming 2027</span></div>
+<div class="split-base"><span data-scramble class="h-s">Hollow Retreat</span><span class="mono fs-12">22 dB · 30 min to Olsztyn</span></div>
+<span class="mono tone-6 fs-12">Lake shore, Masuria · 2025 · 118&nbsp;m²</span>
+</article>
+<article data-float="260" class="col-9-13 stack-mt-160 card-soon">
+<div class="card-media"><picture data-img="g13"><source type="image/avif" srcset="img/g13-480.avif?v=c861c23c 480w, img/g13-960.avif?v=c861c23c 960w, img/g13-1600.avif?v=c861c23c 1600w" sizes="(max-width: 760px) 74vw, 32vw"><source type="image/webp" srcset="img/g13-480.webp?v=c861c23c 480w, img/g13-960.webp?v=c861c23c 960w, img/g13-1600.webp?v=c861c23c 1600w" sizes="(max-width: 760px) 74vw, 32vw"><img src="img/g13-1600.jpg?v=c861c23c" width="1707" height="2560" data-tone="#6e675e" alt="Stone Breath, rammed earth walls under construction on a hillside above a wooded valley" class="cover ar-45" loading="lazy" decoding="async"></picture><span class="card-soon-tag label">Case · Coming 2028</span></div>
+<div class="split-base"><span data-scramble class="h-s">Stone Breath</span><span class="mono fs-12">In progress</span></div>
+<span class="mono tone-6 fs-12">Hillside house, Transcarpathia · 2026</span>
+</article>
+</div>
+</section>
+
+<!-- MARQUEE -->
+<div aria-hidden="true" data-noscramble class="marquee-band">
+<div data-marquee class="num-xl marquee serif">
+<span>A day, measured</span><span class="tone-5">06:10 → 23:40</span><span>A day, measured</span><span class="tone-5">06:10 → 23:40</span><span>A day, measured</span><span class="tone-5">06:10 → 23:40</span>
+</div>
+</div>
+
+<!-- 07 A DAY, MEASURED -->
+<section data-pin="400" data-noreveal aria-label="A day at Lull House, measured" class="bg-c-2">
+<div data-pin-inner class="stack-h-920 day-pin">
+<div class="fill day-frame">
+<picture data-img="g15"><source media="(max-width: 760px) and (orientation: portrait)" type="image/avif" srcset="img/g15m-480.avif?v=f2cf8b02 480w, img/g15m-960.avif?v=f2cf8b02 960w, img/g15m-1366.avif?v=f2cf8b02 1366w" sizes="100vw"><source media="(max-width: 760px) and (orientation: portrait)" type="image/webp" srcset="img/g15m-480.webp?v=f2cf8b02 480w, img/g15m-960.webp?v=f2cf8b02 960w, img/g15m-1366.webp?v=f2cf8b02 1366w" sizes="100vw"><source type="image/avif" srcset="img/g15-480.avif?v=c3d4603e 480w, img/g15-960.avif?v=c3d4603e 960w, img/g15-1600.avif?v=c3d4603e 1600w" sizes="100vw"><source type="image/webp" srcset="img/g15-480.webp?v=c3d4603e 480w, img/g15-960.webp?v=c3d4603e 960w, img/g15-1600.webp?v=c3d4603e 1600w" sizes="100vw"><img src="img/g15-1600.jpg?v=c3d4603e" width="2560" height="1707" data-tone="#393c47" data-day-img="0" alt="The living room at blue dawn, mist over the lake beyond the long window" class="fill cover day-img on" loading="lazy" decoding="async"></picture>
+<picture data-img="h03"><source media="(max-width: 760px) and (orientation: portrait)" type="image/avif" data-srcset="img/h03m-480.avif?v=3eb272a8 480w, img/h03m-960.avif?v=3eb272a8 960w, img/h03m-1366.avif?v=3eb272a8 1366w" sizes="100vw"><source media="(max-width: 760px) and (orientation: portrait)" type="image/webp" data-srcset="img/h03m-480.webp?v=3eb272a8 480w, img/h03m-960.webp?v=3eb272a8 960w, img/h03m-1366.webp?v=3eb272a8 1366w" sizes="100vw"><source type="image/avif" data-srcset="img/h03-480.avif?v=bba18336 480w, img/h03-960.avif?v=bba18336 960w, img/h03-1600.avif?v=bba18336 1600w" sizes="100vw"><source type="image/webp" data-srcset="img/h03-480.webp?v=bba18336 480w, img/h03-960.webp?v=bba18336 960w, img/h03-1600.webp?v=bba18336 1600w" sizes="100vw"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="img/h03-1600.jpg?v=bba18336" width="2560" height="1707" data-tone="#7e6b59" data-defer data-day-img="1" alt="" class="fill cover day-img" decoding="async"></picture>
+<picture data-img="g14"><source media="(max-width: 760px) and (orientation: portrait)" type="image/avif" data-srcset="img/g14m-480.avif?v=135ed0a4 480w, img/g14m-960.avif?v=135ed0a4 960w, img/g14m-1366.avif?v=135ed0a4 1366w" sizes="100vw"><source media="(max-width: 760px) and (orientation: portrait)" type="image/webp" data-srcset="img/g14m-480.webp?v=135ed0a4 480w, img/g14m-960.webp?v=135ed0a4 960w, img/g14m-1366.webp?v=135ed0a4 1366w" sizes="100vw"><source type="image/avif" data-srcset="img/g14-480.avif?v=ecacdc06 480w, img/g14-960.avif?v=ecacdc06 960w, img/g14-1600.avif?v=ecacdc06 1600w" sizes="100vw"><source type="image/webp" data-srcset="img/g14-480.webp?v=ecacdc06 480w, img/g14-960.webp?v=ecacdc06 960w, img/g14-1600.webp?v=ecacdc06 1600w" sizes="100vw"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="img/g14-1600.jpg?v=ecacdc06" width="2560" height="1707" data-tone="#6e6860" data-defer data-day-img="2" alt="" class="fill cover day-img" decoding="async"></picture>
+<picture data-img="h06"><source media="(max-width: 760px) and (orientation: portrait)" type="image/avif" data-srcset="img/h06m-480.avif?v=5319f8c8 480w, img/h06m-960.avif?v=5319f8c8 960w, img/h06m-1366.avif?v=5319f8c8 1366w" sizes="100vw"><source media="(max-width: 760px) and (orientation: portrait)" type="image/webp" data-srcset="img/h06m-480.webp?v=5319f8c8 480w, img/h06m-960.webp?v=5319f8c8 960w, img/h06m-1366.webp?v=5319f8c8 1366w" sizes="100vw"><source type="image/avif" data-srcset="img/h06-480.avif?v=0320f085 480w, img/h06-960.avif?v=0320f085 960w, img/h06-1600.avif?v=0320f085 1600w" sizes="100vw"><source type="image/webp" data-srcset="img/h06-480.webp?v=0320f085 480w, img/h06-960.webp?v=0320f085 960w, img/h06-1600.webp?v=0320f085 1600w" sizes="100vw"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="img/h06-1600.jpg?v=0320f085" width="2560" height="1707" data-tone="#4c3d3a" data-defer data-day-img="3" alt="" class="fill cover day-img" decoding="async"></picture>
+<picture data-img="h09"><source media="(max-width: 760px) and (orientation: portrait)" type="image/avif" data-srcset="img/h09m-480.avif?v=a5aa2e77 480w, img/h09m-960.avif?v=a5aa2e77 960w, img/h09m-1366.avif?v=a5aa2e77 1366w" sizes="100vw"><source media="(max-width: 760px) and (orientation: portrait)" type="image/webp" data-srcset="img/h09m-480.webp?v=a5aa2e77 480w, img/h09m-960.webp?v=a5aa2e77 960w, img/h09m-1366.webp?v=a5aa2e77 1366w" sizes="100vw"><source type="image/avif" data-srcset="img/h09-480.avif?v=849c4770 480w, img/h09-960.avif?v=849c4770 960w, img/h09-1600.avif?v=849c4770 1600w" sizes="100vw"><source type="image/webp" data-srcset="img/h09-480.webp?v=849c4770 480w, img/h09-960.webp?v=849c4770 960w, img/h09-1600.webp?v=849c4770 1600w" sizes="100vw"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="img/h09-1600.jpg?v=849c4770" width="2560" height="1707" data-tone="#2f2620" data-defer data-day-img="4" alt="" class="fill cover day-img" decoding="async"></picture>
+
+</div>
+<div data-axis aria-hidden="true" class="axis axis-light-2"></div>
+<div class="label sec-head"><span>06 / 10 · Lull House</span></div>
+<div class="grid-12 mt-120">
+<h2 class="col-1-5 h-l m-0 serif day-h">A day at <br class="br-day">Lull&nbsp;House, <br class="br-day">measured.</h2>
+<div class="col-10-13 end-r">
+<span class="num-xl span-2"><span id="day-db">31</span></span>
+<span data-noscramble class="mono fs-12">dB · <span id="day-time">06:10</span></span>
+</div>
+</div>
+<div class="div-4">
+<div aria-hidden="true" class="day-track"><div data-day-bar class="fill day-bar"></div></div>
+<div class="day-grid">
+<button data-day-btn="0" data-cursor="31 dB" type="button" aria-pressed="true" class="day-btn">
+<span class="time">06:10</span>
+<span data-noscramble class="label lh-145">Mist on the lake<br>31 dB</span>
+</button>
+<button data-day-btn="1" data-cursor="34 dB" type="button" aria-pressed="false" class="day-btn">
+<span class="time">09:00</span>
+<span data-noscramble class="label lh-145">Coffee, nothing else<br>34 dB</span>
+</button>
+<button data-day-btn="2" data-cursor="28 dB" type="button" aria-pressed="false" class="day-btn">
+<span class="time">14:30</span>
+<span data-noscramble class="label lh-145">Wind in the pines<br>28 dB</span>
+</button>
+<button data-day-btn="3" data-cursor="33 dB" type="button" aria-pressed="false" class="day-btn">
+<span class="time">19:00</span>
+<span data-noscramble class="label lh-145">After the rain<br>33 dB</span>
+</button>
+<button data-day-btn="4" data-cursor="21 dB" type="button" aria-pressed="false" class="day-btn">
+<span class="time">23:40</span>
+<span data-noscramble class="label lh-145">Nothing at all<br>21 dB</span>
+</button>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- 08 PROCESS -->
+<section aria-label="How it goes" class="sec-paper">
+<div data-axis aria-hidden="true" class="axis axis-tan"></div>
+<div class="label sec-head"><span>07 / 10 · Process</span><span>33 dB</span></div>
+<div class="grid-12 mt-120-3">
+<h2 class="col-1-7 h-xl m-0 serif">Five steps, one number.</h2>
+<p class="col-7-12 body-l p proc-intro">From the first night on the plot with a sound meter to the first night in your bedroom. The number goes into the contract at the start.</p>
+</div>
+<ol class="proc-row" data-rise>
+<li><span class="label">01</span><span class="h-s">Silence audit</span></li>
+<li><span class="label">02</span><span class="h-s">Concept</span></li>
+<li><span class="label">03</span><span class="h-s">Design &amp; acoustics</span></li>
+<li><span class="label">04</span><span class="h-s">Construction</span></li>
+<li><span class="label">05</span><span class="h-s">The first night</span></li>
+</ol>
+<a href="method/" class="label link-line-dark-end proc-link">How we work →</a>
+</section>
+
+<!-- 09 VOICES -->
+<section aria-labelledby="h-voices" class="sec-paper-rule">
+<h2 id="h-voices" class="sr-only">Voices</h2>
+<div data-axis aria-hidden="true" class="axis axis-tan"></div>
+<div class="label sec-head"><span>08 / 10 · Voices</span><span>30 dB</span></div>
+<div class="grid-12 mt-120-4">
+<figure class="col-1-6 stack-4">
+<blockquote class="quote m-0 serif">“The first night we woke up at 3 a.m. because it was too quiet. Now we can’t sleep anywhere else.”</blockquote>
+<figcaption class="mono fs-12">Olena &amp; Mark · Lull House</figcaption>
+</figure>
+<figure class="col-7-12 stack-4">
+<blockquote class="quote tone-4 m-0 serif">“We moved twenty minutes out of the city and got two hours of our day back.”</blockquote>
+<figcaption class="mono fs-12">Andriy · Pine Court</figcaption>
+</figure>
+</div>
+</section>
+
+<!-- 10 NUMBERS -->
+<section id="studio" aria-labelledby="h-studio" class="sec-ink">
+<h2 id="h-studio" class="sr-only">Studio in numbers</h2>
+<div class="label sec-head"><span>09 / 10 · Studio</span><span>27 dB</span></div>
+<div class="grid-4-mt-120">
+<div data-rise class="stack-2"><span data-count="12" class="num-xl lh-085">12</span><span class="mono fs-12">Years of quiet work</span></div>
+<div data-rise class="stack-2"><span data-count="38" class="num-xl lh-085">38</span><span class="mono fs-12">Houses built</span></div>
+<div data-rise class="stack-2"><span data-count="6" class="num-xl lh-085">6</span><span class="mono fs-12">Projects a year, never more</span></div>
+<div data-rise class="stack-2"><span data-count="0" class="num-xl lh-085">0</span><span class="mono fs-12">Homes near a highway</span></div>
+</div>
+</section>
+
+<!-- 11 START -->
+<section id="contact" data-noreveal aria-label="Start a project" class="stack-h-940">
+<picture data-img="g09"><source type="image/avif" srcset="img/g09-480.avif?v=b5c3e62b 480w, img/g09-960.avif?v=b5c3e62b 960w, img/g09-1600.avif?v=b5c3e62b 1600w, img/g09-2560.avif?v=b5c3e62b 2560w" sizes="100vw"><source type="image/webp" srcset="img/g09-480.webp?v=b5c3e62b 480w, img/g09-960.webp?v=b5c3e62b 960w, img/g09-1600.webp?v=b5c3e62b 1600w, img/g09-2560.webp?v=b5c3e62b 2560w" sizes="100vw"><img src="img/g09-1600.jpg?v=b5c3e62b" width="2560" height="1707" data-tone="#21242a" data-zoom data-axis-gap=".37 .66" alt="A low travertine house among pines at the edge of a still lake after dusk: the glass room lit warm between two stone blocks, smoke from the chimney, reeds and its reflection in the water" class="fill cover img" loading="lazy" decoding="async"></picture>
+<div data-axis aria-hidden="true" class="axis axis-light"></div>
+<div class="label sec-head"><span>10 / 10 · Contact</span><span>25 dB · Arrived</span></div>
+<div class="grid-12 mt-120 contact-grid">
+<div class="col-6-12 stack-24 contact-intro">
+<h2 class="h-xl m-0 serif">Start with a quiet conversation.</h2>
+<p class="body-l p">Tell us where you want to live. We’ll tell you how quiet it can be.</p>
+</div>
+<div class="col-6-12 stack-24 contact-cta">
+<button type="button" data-start class="contact-btn" data-cursor="Start">Start a project <span aria-hidden="true">→</span></button>
+<p class="label tone-2 lh-16 m-0">Three short steps, two minutes.<br>We reply within two working days. No calls unless you ask.</p>
+<a href="https://github.com/annoris/velora-studio" target="_blank" rel="noopener" class="label link-line contact-mail">Velora Studio — Architecture of Silence, 2026 · velora-studio</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-foot">
+<div data-axis aria-hidden="true" class="axis axis-faint"></div>
+<div class="label grid-12 div-2">
+<div class="col-1-4 stack"><span>Lviv · <span data-noscramble data-clock="Europe/Kyiv">10:24</span></span><span class="tone-3">Rynok Square 14</span></div>
+<div class="col-4-6 stack"><span>Warsaw · <span data-noscramble data-clock="Europe/Warsaw">09:24</span></span><span class="tone-3">Mokotów, Puławska 2</span></div>
+<div class="col-6-10 row"><a href="https://annoris.github.io/velora-studio/" target="_blank" rel="noopener">Velora Studio</a><a href="https://github.com/annoris/velora-studio" target="_blank" rel="noopener">GitHub</a></div>
+<div class="col-10-13 ta-r">Now: 25 dB<br><span class="tone-3">Welcome home.</span></div>
+</div>
+<div class="grid-12 mt-120-2">
+<a href="https://github.com/annoris/velora-studio" target="_blank" rel="noopener" class="col-1-9 fs-fluid">velora-studio</a>
+<span class="col-10-13 body-l ta-r foot-tel">Velora Studio<br><span class="tone-3">Architecture of Silence, 2026.</span></span>
+</div>
+<svg viewBox="0 0 1056 240" role="img" aria-label="VELORA, a stone wall with a house seen through it" class="foot-wm">
+<defs><mask id="fw-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1056" height="240"><rect width="1056" height="240" fill="black"/><path fill="white" d="M167.39236111111111 222.84722222222223Q166.25347222222223 222.84722222222223 164.82986111111111 221.99305555555554Q163.40625 221.13888888888889 162.83680555555554 218.29166666666666L117.85069444444446 37.77777777777777Q115.8576388888889 29.80555555555557 113.4375 26.67361111111113Q111.01736111111111 23.541666666666686 105.32291666666667 22.4027777777778L101.05208333333334 21.548611111111114Q97.06597222222223 20.694444444444457 97.06597222222223 17.84722222222223Q97.06597222222223 15.0 101.33680555555556 15.0H150.02430555555554Q154.01041666666669 15.0 154.01041666666669 18.131944444444457Q154.01041666666669 21.263888888888886 149.17013888888889 21.548611111111114L143.76041666666669 22.11805555555557Q138.92013888888889 22.4027777777778 137.63888888888889 25.1076388888889Q136.35763888888889 27.8125 137.78125 34.076388888888886L170.80902777777777 171.02777777777777Q171.37847222222223 172.73611111111111 172.65972222222223 172.73611111111111Q173.94097222222223 172.73611111111111 174.22569444444446 171.02777777777777L206.96875 40.05555555555557Q210.95486111111111 23.826388888888886 198.42708333333331 22.11805555555557L194.15625 21.548611111111114Q189.31597222222223 20.694444444444457 189.31597222222223 18.131944444444457Q189.31597222222223 15.0 193.30208333333334 15.0H233.16319444444446Q237.43402777777777 15.0 237.43402777777777 17.84722222222223Q237.43402777777777 20.694444444444457 233.44791666666666 21.548611111111114L229.17708333333331 22.4027777777778Q223.76736111111111 23.541666666666686 220.77777777777777 27.95486111111113Q217.78819444444446 32.36805555555557 215.79513888888889 40.34027777777777L171.66319444444446 218.29166666666666Q171.09375 221.13888888888889 169.8125 221.99305555555554Q168.53125 222.84722222222223 167.39236111111111 222.84722222222223Z M250.98958333333331 220.0Q246.71875 220.0 246.71875 216.86805555555554Q246.71875 214.30555555555554 250.42013888888889 213.45138888888889L256.96875 212.3125Q262.9479166666667 211.17361111111111 264.7986111111111 209.18055555555554Q266.64930555555554 207.1875 266.64930555555554 201.20833333333334V33.791666666666686Q266.64930555555554 27.8125 264.7986111111111 25.819444444444443Q262.9479166666667 23.826388888888886 256.96875 22.6875L250.42013888888889 21.548611111111114Q246.71875 20.694444444444457 246.71875 18.131944444444457Q246.71875 15.0 250.98958333333331 15.0H346.65625Q353.2048611111111 15.0 353.77430555555554 21.548611111111114L356.0520833333333 68.8125Q356.62152777777777 73.65277777777777 352.35069444444446 73.65277777777777Q348.93402777777777 73.65277777777777 348.3645833333333 69.95138888888889L346.65625 59.416666666666686Q343.52430555555554 40.05555555555557 333.84375 31.08680555555557Q324.16319444444446 22.11805555555557 307.0798611111111 22.11805555555557Q295.69097222222223 22.11805555555557 291.27777777777777 25.39236111111113Q286.8645833333333 28.666666666666686 286.8645833333333 36.923611111111114V105.54166666666667Q286.8645833333333 109.52777777777779 290.85069444444446 109.52777777777779H305.08680555555554Q317.6145833333333 109.52777777777779 320.46180555555554 96.14583333333334L323.30902777777777 81.90972222222223Q324.44791666666663 77.63888888888889 328.14930555555554 78.20833333333334Q331.28125 78.77777777777777 331.28125 83.04861111111111V147.11111111111111Q331.28125 151.38194444444446 328.14930555555554 151.95138888888889Q324.44791666666663 152.52083333333334 323.30902777777777 148.25L320.46180555555554 134.29861111111111Q318.46875 124.33333333333334 314.90972222222223 121.20138888888889Q311.35069444444446 118.06944444444444 304.8020833333333 118.06944444444444H290.85069444444446Q286.8645833333333 118.06944444444444 286.8645833333333 122.05555555555556V193.52083333333334Q286.8645833333333 203.77083333333334 292.13194444444446 208.3263888888889Q297.39930555555554 212.88194444444446 311.35069444444446 212.88194444444446Q325.58680555555554 212.88194444444446 335.69444444444446 205.62152777777777Q345.8020833333333 198.36111111111111 349.78819444444446 178.43055555555554L353.2048611111111 161.63194444444446Q354.05902777777777 157.93055555555554 357.47569444444446 157.93055555555554Q361.46180555555554 157.93055555555554 360.8923611111111 162.77083333333334L358.04513888888886 213.45138888888889Q357.47569444444446 220.0 350.9270833333333 220.0Z M388.96875 220.0Q384.6979166666667 220.0 384.6979166666667 216.86805555555554Q384.6979166666667 214.30555555555554 388.39930555555554 213.45138888888889L394.9479166666667 212.3125Q400.92708333333337 211.17361111111111 402.7777777777778 209.18055555555554Q404.62847222222223 207.1875 404.62847222222223 201.20833333333334V33.791666666666686Q404.62847222222223 27.8125 402.7777777777778 25.819444444444443Q400.92708333333337 23.826388888888886 394.9479166666667 22.6875L388.39930555555554 21.548611111111114Q384.6979166666667 20.694444444444457 384.6979166666667 18.131944444444457Q384.6979166666667 15.0 388.96875 15.0H441.0729166666667Q445.34375 15.0 445.34375 18.416666666666686Q445.34375 20.979166666666686 442.21180555555554 21.548611111111114L434.52430555555554 22.6875Q428.5451388888889 23.541666666666686 426.69444444444446 25.819444444444457Q424.84375 28.09722222222223 424.84375 34.076388888888886V193.52083333333334Q424.84375 203.77083333333334 430.68055555555554 208.3263888888889Q436.51736111111114 212.88194444444446 445.34375 212.88194444444446Q451.8923611111111 212.88194444444446 458.86805555555554 210.17708333333334Q465.84375 207.47222222222223 471.53819444444446 199.92708333333334Q477.2326388888889 192.38194444444446 480.0798611111111 177.86111111111111L483.78125 158.78472222222223Q484.6354166666667 155.08333333333334 488.05208333333337 155.08333333333334Q492.03819444444446 155.08333333333334 491.46875 159.92361111111111L488.05208333333337 213.45138888888889Q487.4826388888889 220.0 480.93402777777777 220.0Z M582.7534722222222 222.5625Q569.0868055555555 222.5625 557.1284722222222 214.44791666666669Q545.1701388888889 206.33333333333334 536.2013888888889 192.09722222222223Q527.2326388888889 177.86111111111111 522.25 158.64236111111111Q517.2673611111111 139.42361111111111 517.2673611111111 117.21527777777779Q517.2673611111111 95.00694444444444 522.25 75.93055555555557Q527.2326388888889 56.854166666666686 536.2013888888889 42.47569444444446Q545.1701388888889 28.09722222222223 557.1284722222222 20.125000000000014Q569.0868055555555 12.1527777777778 582.7534722222222 12.1527777777778Q596.4201388888889 12.1527777777778 608.2361111111111 20.125000000000014Q620.0520833333334 28.09722222222223 629.1631944444445 42.47569444444446Q638.2743055555555 56.854166666666686 643.2569444444445 75.93055555555557Q648.2395833333334 95.00694444444444 648.2395833333334 117.21527777777779Q648.2395833333334 139.42361111111111 643.2569444444445 158.64236111111111Q638.2743055555555 177.86111111111111 629.1631944444445 192.09722222222223Q620.0520833333334 206.33333333333334 608.2361111111111 214.44791666666669Q596.4201388888889 222.5625 582.7534722222222 222.5625ZM582.7534722222222 214.875Q602.96875 214.875 614.3576388888889 190.67361111111111Q625.7465277777778 166.47222222222223 625.7465277777778 117.21527777777779Q625.7465277777778 67.95833333333334 614.3576388888889 43.89930555555557Q602.96875 19.8402777777778 582.7534722222222 19.8402777777778Q562.8229166666666 19.8402777777778 551.2916666666666 43.89930555555557Q539.7604166666666 67.95833333333334 539.7604166666666 117.21527777777779Q539.7604166666666 166.47222222222223 551.2916666666666 190.67361111111111Q562.8229166666666 214.875 582.7534722222222 214.875Z M796.7534722222222 222.5625Q771.9826388888888 222.5625 765.1493055555555 190.10416666666666L758.6006944444443 158.5Q755.46875 143.125 751.625 135.15277777777777Q747.78125 127.18055555555556 741.0902777777778 124.33333333333334Q734.3993055555555 121.48611111111111 722.7256944444443 121.48611111111111Q718.7395833333333 121.48611111111111 716.4618055555554 123.62152777777777Q714.1840277777777 125.75694444444444 714.1840277777777 128.88888888888889V200.06944444444446Q714.1840277777777 206.04861111111111 716.4618055555554 208.18402777777777Q718.7395833333333 210.31944444444446 726.7118055555555 211.74305555555554L737.2465277777777 213.45138888888889Q740.3784722222222 214.02083333333334 740.3784722222222 216.58333333333334Q740.3784722222222 220.0 736.1076388888888 220.0H678.3090277777777Q674.0381944444443 220.0 674.0381944444443 216.86805555555554Q674.0381944444443 214.30555555555554 677.7395833333333 213.45138888888889L684.2881944444443 212.3125Q690.2673611111111 211.17361111111111 692.1180555555555 209.18055555555554Q693.96875 207.1875 693.96875 201.20833333333334V33.791666666666686Q693.96875 27.8125 692.1180555555555 25.819444444444443Q690.2673611111111 23.826388888888886 684.2881944444443 22.6875L677.7395833333333 21.548611111111114Q674.0381944444443 20.694444444444457 674.0381944444443 18.131944444444457Q674.0381944444443 15.0 678.3090277777777 15.0H736.1076388888888Q752.90625 15.0 766.0034722222222 21.548611111111114Q779.1006944444443 28.09722222222223 786.5034722222222 39.62847222222223Q793.90625 51.15972222222223 793.90625 66.25Q793.90625 84.1875 783.0868055555555 98.56597222222223Q772.2673611111111 112.94444444444444 755.7534722222222 118.92361111111111Q753.7604166666666 119.49305555555556 753.6180555555554 120.77430555555556Q753.4756944444443 122.05555555555556 755.46875 122.90972222222223Q764.5798611111111 127.18055555555556 769.8472222222222 134.86805555555554Q775.1145833333333 142.55555555555554 777.9618055555555 155.36805555555554L784.2256944444443 184.40972222222223Q787.3576388888888 199.21527777777777 791.6284722222222 205.47916666666666Q795.8993055555555 211.74305555555554 802.4479166666666 211.74305555555554Q804.7256944444443 211.74305555555554 806.5763888888888 211.03125Q808.4270833333333 210.31944444444446 811.2743055555554 208.32638888888889Q813.5520833333333 206.90277777777777 815.5451388888888 207.61458333333331Q817.5381944444443 208.32638888888889 817.5381944444443 210.60416666666666Q817.5381944444443 215.44444444444446 811.2743055555554 219.00347222222223Q805.0104166666666 222.5625 796.7534722222222 222.5625ZM733.2604166666666 114.36805555555556Q752.6215277777777 114.36805555555556 762.5868055555554 101.41319444444446Q772.5520833333333 88.45833333333334 772.5520833333333 66.81944444444446Q772.5520833333333 45.75 761.0208333333333 33.934027777777786Q749.4895833333333 22.11805555555557 729.2743055555555 22.11805555555557Q714.1840277777777 22.11805555555557 714.1840277777777 33.50694444444446V98.70833333333334Q714.1840277777777 114.36805555555556 733.2604166666666 114.36805555555556Z M822.8368055555555 220.0Q818.5659722222222 220.0 818.5659722222222 217.15277777777777Q818.5659722222222 214.30555555555554 822.5520833333333 213.45138888888889L826.8229166666666 212.59722222222223Q832.5173611111111 211.45833333333334 835.3645833333333 207.0451388888889Q838.2118055555555 202.63194444444446 840.2048611111111 194.65972222222223L884.3368055555555 16.708333333333343Q884.90625 13.861111111111114 886.1875 13.006944444444457Q887.46875 12.1527777777778 888.6076388888888 12.1527777777778Q890.03125 12.1527777777778 891.3125 13.006944444444457Q892.59375 13.861111111111114 893.1631944444443 16.708333333333343L938.1493055555555 197.22222222222223Q940.1423611111111 205.19444444444446 942.7048611111111 208.3263888888889Q945.2673611111111 211.45833333333334 950.6770833333333 212.59722222222223L954.9479166666666 213.45138888888889Q958.9340277777777 214.30555555555554 958.9340277777777 217.15277777777777Q958.9340277777777 220.0 954.6631944444443 220.0H905.9756944444443Q901.9895833333333 220.0 901.9895833333333 216.86805555555554Q901.9895833333333 213.73611111111111 906.8298611111111 213.45138888888889L912.2395833333333 212.88194444444446Q917.0798611111111 212.3125 918.3611111111111 209.75Q919.6423611111111 207.1875 918.21875 200.92361111111111L907.3993055555555 156.79166666666669Q905.6909722222222 149.38888888888889 898.0034722222222 149.38888888888889H868.1076388888888Q860.7048611111111 149.38888888888889 858.7118055555555 156.79166666666669L849.03125 194.94444444444446Q844.7604166666666 211.17361111111111 857.5729166666666 212.88194444444446L861.84375 213.45138888888889Q866.6840277777777 214.30555555555554 866.6840277777777 216.86805555555554Q866.6840277777777 220.0 862.6979166666666 220.0ZM867.2534722222222 140.84722222222223H898.5729166666666Q903.1284722222222 140.84722222222223 902.2743055555555 136.00694444444446L884.0520833333333 59.701388888888886H882.6284722222222L863.5520833333333 136.00694444444446Q862.6979166666666 140.84722222222223 867.2534722222222 140.84722222222223Z"/></mask></defs>
+<image data-href="img/h08-1600.jpg?v=e247a945" x="0" y="-150" width="1056" height="594" preserveAspectRatio="xMidYMid slice" mask="url(#fw-mask)"></image></svg>
+<div class="label tone-3 row-mt-20"><span>© 2026 Velora Architecture</span><a href="privacy/">Privacy</a><span>No trackers on this site</span><span>Designed in silence</span></div>
+</footer>
+
+</div>
+
+<script src="assets/site.js?v=62d0bde0"></script>
+<template id="t-start-photo"><picture data-img="g09"><source type="image/avif" srcset="img/g09-480.avif?v=b5c3e62b 480w, img/g09-960.avif?v=b5c3e62b 960w, img/g09-1600.avif?v=b5c3e62b 1600w, img/g09-2560.avif?v=b5c3e62b 2560w" sizes="(max-width: 1023px) 100vw, 42vw"><source type="image/webp" srcset="img/g09-480.webp?v=b5c3e62b 480w, img/g09-960.webp?v=b5c3e62b 960w, img/g09-1600.webp?v=b5c3e62b 1600w, img/g09-2560.webp?v=b5c3e62b 2560w" sizes="(max-width: 1023px) 100vw, 42vw"><img src="img/g09-1600.jpg?v=b5c3e62b" width="2560" height="1707" data-tone="#21242a" alt="" class="m-photo-img" loading="lazy" decoding="async"></picture></template>
+<script src="assets/modal.js?v=62d0bde0" defer></script>
+<script src="assets/home.js?v=62d0bde0"></script>
+<script src="assets/live.js?v=62d0bde0" defer></script>
+</body>
+</html>
